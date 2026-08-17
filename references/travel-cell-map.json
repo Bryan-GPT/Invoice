@@ -1,0 +1,33 @@
+{
+  "template_type": "travel",
+  "sheet": "Sheet1",
+  "used_range": "A1:S16",
+  "fields": {
+    "department_text": "A3",
+    "fill_date_text": "G3",
+    "purpose": "L4",
+    "amount_words": "C14"
+  },
+  "row_start": 7,
+  "row_end": 12,
+  "row_fields": {
+    "month": "A",
+    "day": "B",
+    "from": "C",
+    "to": "D",
+    "transport_type": "E",
+    "transport_amount": "F",
+    "lodging_amount_excl_tax": "G",
+    "lodging_input_tax": "H",
+    "lodging_subtotal": "I",
+    "meal_days": "J",
+    "meal_allowance": "K",
+    "meal_actual": "L",
+    "misc_days": "M",
+    "misc_allowance": "N",
+    "misc_actual": "O",
+    "misc_item": "P",
+    "other_amount": "R"
+  },
+  "protected_formula_cells": ["I7", "F13", "G13", "H13", "I13", "K13", "L13", "O13", "R13"]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文报销自动整理"
+  short_description: "自动读取审批和发票，整理两类报销文件夹并填写原格式报销单"
+  default_prompt: "使用 $cn-reimbursement-organizer 扫描当前报销材料，先预览分组与移动方案，再整理文件并填写对应报销单。"

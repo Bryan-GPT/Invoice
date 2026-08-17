@@ -1,0 +1,25 @@
+{
+  "template_type": "matter",
+  "sheet": "Sheet1",
+  "used_range": "A1:J17",
+  "fields": {
+    "fill_date_text": "G4",
+    "department": "B5",
+    "position": "E5",
+    "attachment_count_text": "J5",
+    "payee": "C12",
+    "bank": "F12",
+    "account": "C13"
+  },
+  "row_start": 7,
+  "row_end": 10,
+  "row_fields": {
+    "expense_category": "A",
+    "description": "B",
+    "reimbursement_amount": "D",
+    "input_tax": "E",
+    "gross_total": "F"
+  },
+  "protected_formula_cells": ["D11", "E11", "F11", "H13"],
+  "sanitizer_only_cells": ["D4"]
+}
